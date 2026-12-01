@@ -1,43 +1,61 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://luisgarciaabogados.com/</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/corporativo.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/fiscal-administrativo.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/contratos.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/propiedad-intelectual.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/cobranza.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/proteccion-datos.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/cumplimiento-normativo.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/articulos.html</loc>
   </url>
+
+  <url>
+    <loc>https://luisgarciaabogados.com/iva-en-mexico.html</loc>
+  </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/silencio-administrativo.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/domicilio-fiscal-no-localizado.html</loc>
   </url>
+
   <url>
     <loc>https://luisgarciaabogados.com/proteccion-software.html</loc>
   </url>
-<url>
+
+  <url>
     <loc>https://luisgarciaabogados.com/colaboraciones-corresponsalias.html</loc>
-    <lastmod>2026-10-28</lastmod>
-</url>
+  </url>
+
 </urlset>
